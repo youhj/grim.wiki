@@ -1,3 +1,3 @@
-Welcome to the stencils wiki!
+Welcome to the grim wiki!
 
 - [[brackets]]
