@@ -1,9 +1,6 @@
 # brackets
 
-```
-## Loading required package: grid
-## Loading required package: gridBase
-```
+
 
 - `bracketGrob()` : returns a bracket grob (grid graphical object)
 - `grid.bracket()` : draw a bracket grob

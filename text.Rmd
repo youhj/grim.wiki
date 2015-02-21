@@ -1,5 +1,5 @@
 # text
-```{r message=FALSE,echo=FALSE}
+```{r echo=FALSE, message=FALSE}
 require(grim)
 ```
 
