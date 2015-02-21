@@ -1,0 +1,33 @@
+# Quadrilaterals
+```{r echo=FALSE, message=FALSE}
+library(grim)
+```
+
+- `grim.rect()` : rectangle
+
+## Rectangle
+
+```{r grim_rect_example, fig.width=8, fig.height=3, fig.cap=""}
+par(mar=c(2.5, 2.5, 0.5, 0.5))
+plot(0, type="n", xlim=c(0, 10), ylim=c(0, 10))
+grim.rect(0, 0, 1, 1, hpos=1:9, width=0.9, height=c(1:4, 5, 4:1))
+grim.text(0, 0, 1, 1, hpos=1:9, LETTERS[1:9], cex=c(1:4, 5, 4:1))
+```
+
+
+```{r grim_rect_parameters, eval=FALSE, echo=FALSE}
+plot(0, type="n", xlim=c(0, 10), ylim=c(0, 10))
+abline(0, 1, col="gray")
+points(0:10, 0:10, pch=7, col="red")
+grim.rect(0, 0, 1, 1, hpos=0:3, voffset=0,  width=0.9, height=1:4, just=c("left", "bottom"))
+grim.rect(0, 0, 1, 1, hpos=4, voffset=-1,  width=0.9, height=4, just=c("center", "top"), col="blue")
+```
+
+
+
+
+
+
+
+
+
